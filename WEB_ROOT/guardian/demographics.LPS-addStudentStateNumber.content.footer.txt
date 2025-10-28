@@ -1,0 +1,11 @@
+<script src="/admin/javascript/LPS-addStudentStateNumber.js" type="text/javascript"></script>
+<table id="LPS-AddStudentStateNumber-Table" style="display: none;">
+    <tbody>
+        <tr id="LPS-AddStudentStateNumber-Row">
+            <td class="bold">State Student Number</td>
+            <td>~(state_studentnumber)</td>
+            <td></td>
+            <td></td>
+        </tr>
+    </tbody>
+</table>

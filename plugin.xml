@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<plugin xmlns="http://plugin.powerschool.pearson.com"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation='http://plugin.powerschool.pearson.com plugin.xsd'
+        name="LPS Guardian Add Student Number"
+        version="0.0.0.1"
+        description="Add Student Number to Guardian Page">
+    <publisher name="John Sandoval">
+        <contact email="john.sandoval@lawrence.k12.ma.us"/>
+    </publisher>
+</plugin>
